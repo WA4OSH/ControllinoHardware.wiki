@@ -1,4 +1,4 @@
-#To add add the board types to the your Arduino IDE version 1.6.4 or newer
+##To add add the board types to the your Arduino IDE version 1.6.4 or newer
 
 1) File > Preferences  Then enter the following URL where it says Additional Boards Manager URLs:
    https://raw.githubusercontent.com/Controllino/ControllinoHardware/master/package_ControllinoHardware_index.json
