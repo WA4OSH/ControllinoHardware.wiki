@@ -13,3 +13,5 @@
 ###Links to components used in Controllinos
 *[RV-2123-C2  Real Time Clock Chip](http://www.golledge.com/pdf/products/rtcs/rv2123c2.pdf)
 
+*[SN65HVD08 - RS-485 Transceiver](http://www.ti.com/product/sn65hvd08)
+
