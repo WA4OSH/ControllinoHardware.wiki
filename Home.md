@@ -15,3 +15,4 @@
 
 *[SN65HVD08 - RS-485 Transceiver](http://www.ti.com/product/sn65hvd08)
 
+*[HF41F Power relays](http://www.hongfa.com/pro/HF41F_en.html)
